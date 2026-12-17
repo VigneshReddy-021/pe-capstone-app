@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: pe-capstone-config
+  namespace: dev
+  labels:
+    app: pe-capstone-app
+data:
+  APP_COLOR: "#0f766e"
+  APP_MESSAGE: "Routed via Envoy Gateway + ConfigMap!"
